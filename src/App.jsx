@@ -1,24 +1,27 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
-import Header from './components/Header'
-import Footer from './components/Footer'
+import React, { useEffect } from 'react';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import Menu from './components/Menu';
+import Reviews from './components/Reviews';
+import Social from './components/Social';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
 
-function App() {
-  const [count, setCount] = useState(0)
+export default function App() {
 
   return (
-    <div>
+    <div className="bg-dark text-white">
       <Header />
       <main>
-        Bismillah Restaurant
+        <Hero />
+        <Menu />
+        <Reviews />
+        <Social />
+        <Contact />
       </main>
       <Footer />
     </div>
-  )
+  );
   
   
 }
-
-export default App
